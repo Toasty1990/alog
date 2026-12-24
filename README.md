@@ -1,6 +1,6 @@
-# alog
+# Jer Watch
 
-Alog output — agentic receipts archive. Lists of verbatim, timestamped
+Jer Watch — agentic receipts archive. Lists of verbatim, timestamped
 statements mined from public streams/posts, kept as plain text
 (markdown + csv) and published as a static site.
 
