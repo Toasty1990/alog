@@ -4,6 +4,12 @@ Alog output — agentic receipts archive. Lists of verbatim, timestamped
 statements mined from public streams/posts, kept as plain text
 (markdown + csv) and published as a static site.
 
+## Search & access
+
+- `docs/search.html` — vanilla-JS search over all timestamped entries (`/` to focus, `?q=` URLs are shareable, category chips, every hit permalinks via `§`)
+- `docs/raw/entries.jsonl` / `entries.csv` — flat dump of every entry for grep/jq
+- Document pages keep full no-JS readability; search is progressive enhancement
+
 ## Lists
 
 - `renfair-moderation-scan.md` — 2h livestream transcript, moderation-scan format (2026-12-23)
