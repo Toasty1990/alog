@@ -247,8 +247,8 @@ def render_doc_md(p: Path, entries: list) -> str:
         if e["id"] in injected:
             continue
 
-        def inject(m, _id=e["id"]):
-            return f"<li id='e{_id}'>{m.group(1)}</li>"
+        def inject(m, _id=e["id"], _ts=e["ts"]):
+            return f"<li id='e{_id}'><strong>{_ts}</strong>{m.group(1)}</li>"
 
         pat = re.compile(r"<li><strong>" + re.escape(e["ts"]) + r"</strong>(.*?)</li>",
                          re.S)
